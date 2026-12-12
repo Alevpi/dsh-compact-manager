@@ -1040,10 +1040,12 @@ function SettingsPanel() {
 
   const panes = { model: modelPane, trigger: triggerPane, ingress: ingressPane, diag: diagPane };
 
-  return h("div", { className: "dsh-ledger-root" },
+  return h("div", { className: "dsh-ledger-root", lang: locale },
     h("div", { className: "dsh-ledger-title" },
       h("span", { className: "dsh-ledger-title-icon", "aria-hidden": "true" }, h(FoldBoltIcon)),
-      h("h2", null, "压缩管理"),
+      h("h2", null, locale === "ru" ? "Управление сжатием" : "Compact Manager"),
+      h("select", { className: "dsh-ledger-locale", "aria-label": "Interface language", value: locale, onChange: chooseLocale },
+        h("option", { value: "en" }, "English"), h("option", { value: "ru" }, "Русский")),
       health ? h("span", { className: "dsh-ledger-ver" }, "v" + health.version) : null
     ),
     h("p", { className: "dsh-ledger-muted" }, "独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。"),
