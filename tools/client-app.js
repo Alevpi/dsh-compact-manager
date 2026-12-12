@@ -422,6 +422,8 @@ function useLocale() {
 const LOCALE_NAMES = { en: "English", ru: "Русский" };
 
 function SettingsPanel() {
+  const [locale, changeLocale] = useLocale();
+  const chooseLocale = (event) => changeLocale(event.target.value);
   // The trigger tab opens first: it is where the engine choice now lives, and that
   // choice decides which of the other tabs' settings can have any effect.
   const [tab, setTab] = React.useState("trigger");
