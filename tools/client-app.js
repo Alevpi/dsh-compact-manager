@@ -397,6 +397,30 @@ function FoldBoltIcon(props) {
  * saviour page was already a single screen that people learned. Splitting by
  * subsystem keeps both recognisable instead of interleaving thirteen fields.
  */
+// UI locale is persisted independently from the plugin configuration.
+const LOCALE_KEY = "dsh-compact-manager.locale";
+function getLocale() {
+  try { return localStorage.getItem(LOCALE_KEY) === "ru" ? "ru" : "en"; }
+  catch { return "en"; }
+}
+let activeLocale = getLocale();
+const localeSubscribers = new Set();
+function setLocale(locale) {
+  activeLocale = locale === "ru" ? "ru" : "en";
+  try { localStorage.setItem(LOCALE_KEY, activeLocale); } catch {}
+  for (const update of localeSubscribers) update(activeLocale);
+}
+function useLocale() {
+  const [locale, setValue] = React.useState(activeLocale);
+  React.useEffect(() => {
+    const update = (value) => setValue(value);
+    localeSubscribers.add(update);
+    return () => localeSubscribers.delete(update);
+  }, []);
+  return [locale, setLocale];
+}
+const LOCALE_NAMES = { en: "English", ru: "Русский" };
+
 function SettingsPanel() {
   // The trigger tab opens first: it is where the engine choice now lives, and that
   // choice decides which of the other tabs' settings can have any effect.
