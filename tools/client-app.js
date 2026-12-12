@@ -54,6 +54,7 @@ async function api(params = "", data, signal) {
  * popup itself.
  */
 function PopupBridge({ sessionId }) {
+  const [locale] = useLocale();
   const anchor = React.useRef(null);
   const [footer, setFooter] = React.useState(null);
   const [state, setState] = React.useState(undefined);
