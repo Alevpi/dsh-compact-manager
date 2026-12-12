@@ -420,7 +420,7 @@ function useLocale() {
   }, []);
   return [locale, setLocale];
 }
-const LOCALE_NAMES const UI_TRANSLATIONS = {"en":{"合并摘要":"Merge summary","折页":"Fold history","正在提交":"Applying changes","等待当前步骤结束":"Waiting for the current step to finish","正在折页":"Folding history","正在合并摘要":"Merging summary","正在压缩":"Compacting","手动模型压缩":"Compact with model","再点一次确认折页":"Click again to confirm folding","手动机械压缩":"Fold history locally","压缩管理":"Compact Manager","正在读取设置…":"Loading settings…","测试中…":"Testing…","通过":"Passed","失败":"Failed","未知错误":"Unknown error","取消":"Cancel","已自动保存":"Saved automatically","未保存：":"Unsaved:","保存中…":"Saving…","读取失败":"Failed to load","记录已清除":"Records cleared","清除失败":"Failed to clear","测试失败":"Test failed","重试":"Retry","刷新":"Refresh","清除记录":"Clear records","清除中…":"Clearing…","最近错误：":"Recent errors:","自动压缩":"Automatic","模型":"Model","机械":"Mechanical","状态":"Status","压缩引擎":"Compaction engine","算出的触发点":"Calculated trigger point","计算中…":"Calculating…","尚未运行":"Not run yet","最近一次":"Latest run","模型压缩":"Model compaction","压缩次数":"Compaction runs","手动压缩":"Manual compaction","共省":"Total saved","上次用的模型":"Last model used","非模型压缩":"Non-model compaction","手动折页":"Manual folding","接管折页":"Automatic folding takeover","贴图改写":"Image rewrites","上次折页时间":"Last fold time","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"This page failed to render. The details below can be shared with the developer.","再点一次把旧历史换成短卡，不可恢复":"Click again to replace old history with a compact card. This cannot be undone.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Mechanical folding: replace old history with a compact card. No model call or token cost.","（需再点一次确认）":"(Click again to confirm)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"This replaces old history with a compact card and cannot be undone. Click again to confirm.","已排除异常历史用量，当前按消息和工具估算。":"Abnormal historical usage was excluded; estimates are based on messages and tools.","已按新模型的上下文容量重新估算。":"Recalculated using the new model's context capacity.","当前会话的 Compact 后端尚未就绪。":"The Compact backend is not ready for this session.","重试压缩模型":"Retry model compaction","默认推理":"Default reasoning","长度 ":"Length ","启用自动压缩辅助":"Enable automatic compaction assistance","压缩方式":"Compaction strategy","官方优先，失败后救援":"Official first, fallback on failure","直接使用备用模型":"Use fallback model directly","救援前官方失败次数":"Official failures before fallback","次":"attempts","备用模型 1":"Fallback model 1","压缩模型":"Compaction model","请选择模型":"Select a model","模型默认":"Model default","备用模型 2":"Fallback model 2","备用压缩模型":"Secondary fallback model","不启用备用模型":"No fallback model","连通性测试":"Connectivity test","测试长度":"Test size","极小（≈200 tok）":"Tiny (≈200 tokens)","未配置":"Not configured","入境定形":"Ingress shaping","允许密图":"Allow dense images","入境阈值":"Ingress threshold","超过这个量才摘录或贴图。":"Summarize or render as an image only above this size.","传图像素预算":"Image pixel budget","密图节省":"Dense-image savings threshold","折页二次确认":"Confirm folding twice","读取中…":"Loading…","再点一次清空全部历史记录，不可恢复":"Click again to clear all history records. This cannot be undone.","清空所有累计记录，包括磁盘上的统计文件":"Clear all accumulated records, including statistics files on disk.","再点一次确认清除":"Click again to confirm clearing","接管自动压缩阈值":"Override automatic compaction threshold","窗口 ":"Window "," tok · 输出预留 ":" tokens · Reserved output "," tok · 消息预算 ":" tokens · Message budget ","保留原文 ":"Preserved text ","可压区域 ":"Foldable region ","窗口 × ":"Window × ","← 采用":"Use this value","消息预算 − headroom":"Message budget − headroom","预留空间 ":"Reserved headroom ","输出预留 ":"Reserved output ","按当前模型计价：":"Cost estimate for the current model:"," 分 ":" min "," 秒":" sec","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"No compaction model is selected and the engine is Mechanical: automatic compaction will fold history locally. Manual model compaction above still uses the official summarizer.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"No compaction model is selected. Manual model compaction uses the official summarizer (the current chat model). If it fails, no fallback model is available; you will be asked to select a compaction model."},"ru":{"合并摘要":"Объединение сводки","折页":"Сворачивание истории","正在提交":"Применение изменений","等待当前步骤结束":"Ожидание завершения текущего шага","正在折页":"Сворачивание истории","正在合并摘要":"Объединение сводки","正在压缩":"Сжатие","手动模型压缩":"Сжать моделью","再点一次确认折页":"Нажмите ещё раз для подтверждения","手动机械压缩":"Механически свернуть историю","压缩管理":"Управление сжатием","正在读取设置…":"Загрузка настроек…","测试中…":"Выполняется тест…","通过":"Успешно","失败":"Ошибка","未知错误":"Неизвестная ошибка","取消":"Отмена","已自动保存":"Сохранено автоматически","未保存：":"Не сохранено:","保存中…":"Сохранение…","读取失败":"Ошибка чтения","记录已清除":"Записи очищены","清除失败":"Не удалось очистить","测试失败":"Ошибка теста","重试":"Повторить","刷新":"Обновить","清除记录":"Очистить записи","清除中…":"Очистка…","最近错误：":"Последние ошибки:","自动压缩":"Автоматическое","模型":"Модель","机械":"Механический","状态":"Состояние","压缩引擎":"Движок сжатия","算出的触发点":"Рассчитанный порог","计算中…":"Расчёт…","尚未运行":"Ещё не запускалось","最近一次":"Последний запуск","模型压缩":"Сжатие моделью","压缩次数":"Количество сжатий","手动压缩":"Ручное сжатие","共省":"Всего сэкономлено","上次用的模型":"Последняя использованная модель","非模型压缩":"Сжатие без модели","手动折页":"Ручное сворачивание","接管折页":"Перехват сворачивания","贴图改写":"Преобразование в изображения","上次折页时间":"Время последнего сворачивания","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику.","再点一次把旧历史换成短卡，不可恢复":"Нажмите ещё раз, чтобы заменить старую историю краткой карточкой. Отменить это нельзя.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Механическое сворачивание: заменить старую историю краткой карточкой. Без вызова модели и расхода токенов.","（需再点一次确认）":"(Нужно повторное нажатие для подтверждения)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"Старая история будет заменена краткой карточкой. Это необратимо. Нажмите ещё раз для подтверждения.","已排除异常历史用量，当前按消息和工具估算。":"Аномальные исторические расходы исключены; оценка основана на сообщениях и инструментах.","已按新模型的上下文容量重新估算。":"Пересчитано с учётом размера контекста новой модели.","当前会话的 Compact 后端尚未就绪。":"Бэкенд Compact для этой сессии ещё не готов.","重试压缩模型":"Повторить сжатие моделью","默认推理":"По умолчанию модели","长度 ":"Длина ","启用自动压缩辅助":"Включить помощь автоматическому сжатию","压缩方式":"Способ сжатия","官方优先，失败后救援":"Сначала штатный, затем резервный","直接使用备用模型":"Сразу использовать резервную модель","救援前官方失败次数":"Число ошибок штатного сжатия до переключения","次":"попыток","备用模型 1":"Резервная модель 1","压缩模型":"Модель сжатия","请选择模型":"Выберите модель","模型默认":"По умолчанию модели","备用模型 2":"Резервная модель 2","备用压缩模型":"Вторая резервная модель","不启用备用模型":"Не использовать резервную модель","连通性测试":"Проверка соединения","测试长度":"Размер теста","极小（≈200 tok）":"Минимальный (≈200 токенов)","未配置":"Не настроено","入境定形":"Обработка входящих данных","允许密图":"Разрешить плотные изображения","入境阈值":"Порог входящих данных","超过这个量才摘录或贴图。":"Сокращать текст или создавать изображение только при превышении этого объёма.","传图像素预算":"Бюджет пикселей изображения","密图节省":"Порог экономии для плотного изображения","折页二次确认":"Повторное подтверждение сворачивания","读取中…":"Чтение…","再点一次清空全部历史记录，不可恢复":"Нажмите ещё раз, чтобы очистить всю историю. Это необратимо.","清空所有累计记录，包括磁盘上的统计文件":"Очистить все накопленные записи, включая файлы статистики на диске.","再点一次确认清除":"Нажмите ещё раз для подтверждения очистки","接管自动压缩阈值":"Переопределить порог автоматического сжатия","窗口 ":"Окно контекста "," tok · 输出预留 ":" токенов · Резерв вывода "," tok · 消息预算 ":" токенов · Бюджет сообщений ","保留原文 ":"Сохраняемый текст ","可压区域 ":"Область сжатия ","窗口 × ":"Окно × ","← 采用":"Применить это значение","消息预算 − headroom":"Бюджет сообщений − headroom","预留空间 ":"Резерв свободного места ","输出预留 ":"Резерв вывода ","按当前模型计价：":"Расчёт стоимости для текущей модели:"," 分 ":" мин "," 秒":" сек","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"Модель сжатия не выбрана, а движок установлен в режим «Механический»: автоматическое сжатие будет сворачивать историю локально. Ручное сжатие моделью по-прежнему использует штатный суммаризатор.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"Модель сжатия не выбрана. Ручное сжатие моделью использует штатный суммаризатор (модель текущего диалога). Если он завершится ошибкой, резервной модели нет — система предложит её выбрать.","这个页面渲染时出错了。下面的信息可以 отправить разработчику。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику."}};
+const LOCALE_NAMES const UI_TRANSLATIONS = {"en":{"合并摘要":"Merge summary","折页":"Fold history","正在提交":"Applying changes","等待当前步骤结束":"Waiting for the current step to finish","正在折页":"Folding history","正在合并摘要":"Merging summary","正在压缩":"Compacting","手动模型压缩":"Compact with model","再点一次确认折页":"Click again to confirm folding","手动机械压缩":"Fold history locally","压缩管理":"Compact Manager","正在读取设置…":"Loading settings…","测试中…":"Testing…","通过":"Passed","失败":"Failed","未知错误":"Unknown error","取消":"Cancel","已自动保存":"Saved automatically","未保存：":"Unsaved:","保存中…":"Saving…","读取失败":"Failed to load","记录已清除":"Records cleared","清除失败":"Failed to clear","测试失败":"Test failed","重试":"Retry","刷新":"Refresh","清除记录":"Clear records","清除中…":"Clearing…","最近错误：":"Recent errors:","自动压缩":"Automatic","模型":"Model","机械":"Mechanical","状态":"Status","压缩引擎":"Compaction engine","算出的触发点":"Calculated trigger point","计算中…":"Calculating…","尚未运行":"Not run yet","最近一次":"Latest run","模型压缩":"Model compaction","压缩次数":"Compaction runs","手动压缩":"Manual compaction","共省":"Total saved","上次用的模型":"Last model used","非模型压缩":"Non-model compaction","手动折页":"Manual folding","接管折页":"Automatic folding takeover","贴图改写":"Image rewrites","上次折页时间":"Last fold time","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"This page failed to render. The details below can be shared with the developer.","再点一次把旧历史换成短卡，不可恢复":"Click again to replace old history with a compact card. This cannot be undone.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Mechanical folding: replace old history with a compact card. No model call or token cost.","（需再点一次确认）":"(Click again to confirm)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"This replaces old history with a compact card and cannot be undone. Click again to confirm.","已排除异常历史用量，当前按消息和工具估算。":"Abnormal historical usage was excluded; estimates are based on messages and tools.","已按新模型的上下文容量重新估算。":"Recalculated using the new model's context capacity.","当前会话的 Compact 后端尚未就绪。":"The Compact backend is not ready for this session.","重试压缩模型":"Retry model compaction","默认推理":"Default reasoning","长度 ":"Length ","启用自动压缩辅助":"Enable automatic compaction assistance","压缩方式":"Compaction strategy","官方优先，失败后救援":"Official first, fallback on failure","直接使用备用模型":"Use fallback model directly","救援前官方失败次数":"Official failures before fallback","次":"attempts","备用模型 1":"Fallback model 1","压缩模型":"Compaction model","请选择模型":"Select a model","模型默认":"Model default","备用模型 2":"Fallback model 2","备用压缩模型":"Secondary fallback model","不启用备用模型":"No fallback model","连通性测试":"Connectivity test","测试长度":"Test size","极小（≈200 tok）":"Tiny (≈200 tokens)","未配置":"Not configured","入境定形":"Ingress shaping","允许密图":"Allow dense images","入境阈值":"Ingress threshold","超过这个量才摘录或贴图。":"Summarize or render as an image only above this size.","传图像素预算":"Image pixel budget","密图节省":"Dense-image savings threshold","折页二次确认":"Confirm folding twice","读取中…":"Loading…","再点一次清空全部历史记录，不可恢复":"Click again to clear all history records. This cannot be undone.","清空所有累计记录，包括磁盘上的统计文件":"Clear all accumulated records, including statistics files on disk.","再点一次确认清除":"Click again to confirm clearing","接管自动压缩阈值":"Override automatic compaction threshold","窗口 ":"Window "," tok · 输出预留 ":" tokens · Reserved output "," tok · 消息预算 ":" tokens · Message budget ","保留原文 ":"Preserved text ","可压区域 ":"Foldable region ","窗口 × ":"Window × ","← 采用":"Use this value","消息预算 − headroom":"Message budget − headroom","预留空间 ":"Reserved headroom ","输出预留 ":"Reserved output ","按当前模型计价：":"Cost estimate for the current model:"," 分 ":" min "," 秒":" sec","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"No compaction model is selected and the engine is Mechanical: automatic compaction will fold history locally. Manual model compaction above still uses the official summarizer.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"No compaction model is selected. Manual model compaction uses the official summarizer (the current chat model). If it fails, no fallback model is available; you will be asked to select a compaction model."},"ru":{"合并摘要":"Объединение сводки","折页":"Сворачивание истории","正在提交":"Применение изменений","等待当前步骤结束":"Ожидание завершения текущего шага","正在折页":"Сворачивание истории","正在合并摘要":"Объединение сводки","正在压缩":"Сжатие","手动模型压缩":"Сжать моделью","再点一次确认折页":"Нажмите ещё раз для подтверждения","手动机械压缩":"Механически свернуть историю","压缩管理":"Управление сжатием","正在读取设置…":"Загрузка настроек…","测试中…":"Выполняется тест…","通过":"Успешно","失败":"Ошибка","未知错误":"Неизвестная ошибка","取消":"Отмена","已自动保存":"Сохранено автоматически","未保存：":"Не сохранено:","保存中…":"Сохранение…","读取失败":"Ошибка чтения","记录已清除":"Записи очищены","清除失败":"Не удалось очистить","测试失败":"Ошибка теста","重试":"Повторить","刷新":"Обновить","清除记录":"Очистить записи","清除中…":"Очистка…","最近错误：":"Последние ошибки:","自动压缩":"Автоматическое","模型":"Модель","机械":"Механический","状态":"Состояние","压缩引擎":"Движок сжатия","算出的触发点":"Рассчитанный порог","计算中…":"Расчёт…","尚未运行":"Ещё не запускалось","最近一次":"Последний запуск","模型压缩":"Сжатие моделью","压缩次数":"Количество сжатий","手动压缩":"Ручное сжатие","共省":"Всего сэкономлено","上次用的模型":"Последняя использованная модель","非模型压缩":"Сжатие без модели","手动折页":"Ручное сворачивание","接管折页":"Перехват сворачивания","贴图改写":"Преобразование в изображения","上次折页时间":"Время последнего сворачивания","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику.","再点一次把旧历史换成短卡，不可恢复":"Нажмите ещё раз, чтобы заменить старую историю краткой карточкой. Отменить это нельзя.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Механическое сворачивание: заменить старую историю краткой карточкой. Без вызова модели и расхода токенов.","（需再点一次确认）":"(Нужно повторное нажатие для подтверждения)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"Старая история будет заменена краткой карточкой. Это необратимо. Нажмите ещё раз для подтверждения.","已排除异常历史用量，当前按消息和工具估算。":"Аномальные исторические расходы исключены; оценка основана на сообщениях и инструментах.","已按新模型的上下文容量重新估算。":"Пересчитано с учётом размера контекста новой модели.","当前会话的 Compact 后端尚未就绪。":"Бэкенд Compact для этой сессии ещё не готов.","重试压缩模型":"Повторить сжатие моделью","默认推理":"По умолчанию модели","长度 ":"Длина ","启用自动压缩辅助":"Включить помощь автоматическому сжатию","压缩方式":"Способ сжатия","官方优先，失败后救援":"Сначала штатный, затем резервный","直接使用备用模型":"Сразу использовать резервную модель","救援前官方失败次数":"Число ошибок штатного сжатия до переключения","次":"попыток","备用模型 1":"Резервная модель 1","压缩模型":"Модель сжатия","请选择模型":"Выберите модель","模型默认":"По умолчанию модели","备用模型 2":"Резервная модель 2","备用压缩模型":"Вторая резервная модель","不启用备用模型":"Не использовать резервную модель","连通性测试":"Проверка соединения","测试长度":"Размер теста","极小（≈200 tok）":"Минимальный (≈200 токенов)","未配置":"Не настроено","入境定形":"Обработка входящих данных","允许密图":"Разрешить плотные изображения","入境阈值":"Порог входящих данных","超过这个量才摘录或贴图。":"Сокращать текст или создавать изображение только при превышении этого объёма.","传图像素预算":"Бюджет пикселей изображения","密图节省":"Порог экономии для плотного изображения","折页二次确认":"Повторное подтверждение сворачивания","读取中…":"Чтение…","再点一次清空全部历史记录，不可恢复":"Нажмите ещё раз, чтобы очистить всю историю. Это необратимо.","清空所有累计记录，包括磁盘上的统计文件":"Очистить все накопленные записи, включая файлы статистики на диске.","再点一次确认清除":"Нажмите ещё раз для подтверждения очистки","接管自动压缩阈值":"Переопределить порог автоматического сжатия","窗口 ":"Окно контекста "," tok · 输出预留 ":" токенов · Резерв вывода "," tok · 消息预算 ":" токенов · Бюджет сообщений ","保留原文 ":"Сохраняемый текст ","可压区域 ":"Область сжатия ","窗口 × ":"Окно × ","← 采用":"Применить это значение","消息预算 − headroom":"Бюджет сообщений − headroom","预留空间 ":"Резерв свободного места ","输出预留 ":"Резерв вывода ","按当前模型计价：":"Расчёт стоимости для текущей модели:"," 分 ":" мин "," 秒":" сек","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"Модель сжатия не выбрана, а движок установлен в режим «Механический»: автоматическое сжатие будет сворачивать историю локально. Ручное сжатие моделью по-прежнему использует штатный суммаризатор.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"Модель сжатия не выбрана. Ручное сжатие моделью использует штатный суммаризатор (модель текущего диалога). Если он завершится ошибкой, резервной модели нет — система предложит её выбрать.","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику."}};
 function tr(source) { return UI_TRANSLATIONS[activeLocale]?.[source] || UI_TRANSLATIONS.en[source] || source; }
 
 function SettingsPanel() {
@@ -1017,13 +1017,13 @@ function SettingsPanel() {
         onClick: resetStats
       },
         h(SettingIcon, { name: "trash", size: 13 }),
-        resetBusy ? tr("清除中…") : resetArmed ? tr("再点一次确认清除") : tr(tr("清除记录"))),
+        resetBusy ? tr("清除中…") : resetArmed ? tr("再点一次确认清除") : tr("清除记录")),
       health ? h("span", { className: "dsh-ledger-ver" }, "v" + health.version) : null
     ),
     healthError ? h("div", { className: "dsh-ledger-note", "data-error": true }, healthError) : null,
     health ? h(DiagGroups, { health }) : h("p", { className: "dsh-ledger-muted" }, "点“刷新”读取 Host 端计数：入境整形、两种压缩策略各自的次数。"),
     health && health.ingress.lastError
-      ? h("div", { className: "dsh-ledger-note", "data-error": true }, tr(tr("最近错误：")) + health.ingress.lastError)
+      ? h("div", { className: "dsh-ledger-note", "data-error": true }, tr("最近错误：") + health.ingress.lastError)
       : null,
     // The fold-card sample used to sit here, left over from the fold tab that was
     // removed. It was reference material rather than a reading, so it went with
@@ -1052,10 +1052,10 @@ function SettingsPanel() {
     ),
     h("p", { className: "dsh-ledger-muted" }, "独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。"),
     h(TabBar, { tabs: [
-      { id: "trigger", label: tr(tr("自动压缩")), icon: "gauge" },
-      { id: "model", label: tr(tr("模型")), icon: "model" },
-      { id: "ingress", label: tr(tr("机械")), icon: "ingress" },
-      { id: "diag", label: tr(tr("状态")), icon: "pulse", badge: health && health.ingress.ok === false ? "!" : undefined }
+      { id: "trigger", label: tr("自动压缩"), icon: "gauge" },
+      { id: "model", label: tr("模型"), icon: "model" },
+      { id: "ingress", label: tr("机械"), icon: "ingress" },
+      { id: "diag", label: tr("状态"), icon: "pulse", badge: health && health.ingress.ok === false ? "!" : undefined }
     ], active: tab, onSelect: setTab }),
     panes[tab],
     message
@@ -1141,8 +1141,8 @@ function NumberField({ icon, label, hint, value, disabled, options, onCommit }) 
  * strategy. Neither branch depends on `ENGINES` order.
  */
 const ENGINE_CHOICES = [
-  ["ledger", tr(tr("机械"))],
-  ["saviour", tr(tr("模型"))]
+  ["ledger", tr("机械")],
+  ["saviour", tr("模型")]
 ];
 
 /** Which of the two buttons a config selects. */
@@ -1159,7 +1159,7 @@ function enginePatch(choice) {
 
 function EngineChoice({ config, onPick }) {
   const active = engineChoice(config);
-  return h("span", { className: "dsh-ledger-seg", role: "group", "aria-label": tr(tr("压缩引擎")) },
+  return h("span", { className: "dsh-ledger-seg", role: "group", "aria-label": tr("压缩引擎") },
     ENGINE_CHOICES.map(([value, text]) => h("button", {
       key: value,
       type: "button",
@@ -1175,7 +1175,7 @@ function EngineChoice({ config, onPick }) {
 /** The row this control renders. It is the only place that decides who does the
  *  automatic compaction; `压缩方式` below only refines the model branch. */
 function engineRow(row, config, patch) {
-  return row("replace", tr(tr("压缩引擎")),
+  return row("replace", tr("压缩引擎"),
     "决定自动压缩走哪条路：机械＝本地折页接管，不调模型、不花 token；模型＝由压缩模型参与，具体是「官方优先失败后救援」还是「直接用模型」由下方「压缩方式」决定。手动按钮不受它影响：「手动模型压缩」永远走模型路径（具体按「压缩方式」），「手动机械压缩」永远折页。",
     h(EngineChoice, { config, onPick: patch }));
 }
@@ -1232,8 +1232,8 @@ function TriggerPane({ config, patch, saving, preview, previewBusy, loadPreview,
     h("div", { className: "dsh-ledger-result" },
       h("div", { className: "dsh-ledger-result-head" },
         h("span", { className: "dsh-ledger-result-title" },
-          h(SettingIcon, { name: "pulse", size: 13 }), tr(tr("算出的触发点"))),
-        previewBusy ? h("span", { className: "dsh-ledger-ver" }, tr(tr("计算中…"))) : null
+          h(SettingIcon, { name: "pulse", size: 13 }), tr("算出的触发点")),
+        previewBusy ? h("span", { className: "dsh-ledger-ver" }, tr("计算中…")) : null
       ),
 
       preview?.error
@@ -1332,7 +1332,7 @@ function DiagGroups({ health }) {
   const mechanical = health.compaction?.mechanical ?? {};
   const lastRun = model.lastBefore || model.lastAfter
     ? `${formatTokens(model.lastBefore)} → ${formatTokens(model.lastAfter)} tok`
-    : tr(tr("尚未运行"));
+    : tr("尚未运行");
 
   // The model that answered the most recent run, plus when. Rendered as a full-width
   // row rather than a cell because a provider/model pair plus a timestamp does not fit
@@ -1341,17 +1341,17 @@ function DiagGroups({ health }) {
   const last = model.last ?? {};
   const lastModelLabel = last.provider && last.model
     ? `${last.provider}/${last.model}` + (last.reasoningEffort ? ` · ${last.reasoningEffort}` : "")
-    : tr(tr("尚未运行"));
+    : tr("尚未运行");
   const lastModelNote = last.at
     ? new Date(last.at).toLocaleString()
     : "";
 
-  // The fold has no model to name, so its tr(tr("最近一次")) row shows the span and the
+  // The fold has no model to name, so its tr("最近一次") row shows the span and the
   // time. `lastFoldAt` is zero until the first fold of the process, which is a
   // different state from "folded, but the numbers were lost".
   const lastFold = mechanical.lastBefore || mechanical.lastAfter
     ? `${formatTokens(mechanical.lastBefore)} → ${formatTokens(mechanical.lastAfter)} tok`
-    : tr(tr("尚未运行"));
+    : tr("尚未运行");
   const lastFoldNote = mechanical.lastAt ? new Date(mechanical.lastAt).toLocaleString() : "";
 
   // The group holds two different ways of saving tokens locally — folding old
@@ -1362,9 +1362,9 @@ function DiagGroups({ health }) {
 
   return h("div", { className: "dsh-ledger-diag-groups" },
     h("div", { className: "dsh-ledger-diag-group", "data-kind": "model" },
-      h(DiagGroupHead, { title: tr(tr("模型压缩")), note: "调模型生成摘要，会花 token；官方摘要器也算在内" }),
+      h(DiagGroupHead, { title: tr("模型压缩"), note: "调模型生成摘要，会花 token；官方摘要器也算在内" }),
       h("div", { className: "dsh-ledger-grid" },
-        // The total (tr(tr("压缩次数"))) was removed on request: it was the sum of the two
+        // The total (tr("压缩次数")) was removed on request: it was the sum of the two
         // cells below, so it repeated information the split already carried.
         h(DiagCell, {
           label: "接管压缩",
@@ -1372,7 +1372,7 @@ function DiagGroups({ health }) {
           title: "自动触发的模型压缩：上下文达到阈值，或官方引擎失败后由本插件接管。你没有点击，是它在自己跑。"
         }),
         h(DiagCell, {
-          label: tr(tr("手动压缩")),
+          label: tr("手动压缩"),
           value: String(model.manualRuns ?? 0),
           title: "你主动触发的模型压缩：输入栏「手动模型压缩」按钮，或 /compact-manager 命令。官方摘要器与压缩模型的运行都算在这里。"
         }),
@@ -1383,12 +1383,12 @@ function DiagGroups({ health }) {
           title: "模型压缩真正报错的次数：官方摘要器失败与压缩模型失败都计入，因为它们都花掉了一次请求。用户主动取消不计入。"
         }),
         h(DiagCell, {
-          label: tr(tr("共省")),
+          label: tr("共省"),
           value: formatTokens(model.savedTokens) + " tok",
           title: "累计省下的 token：每次压缩前后请求估算之差求和。"
         }),
         h(DiagCell, {
-          label: tr(tr("最近一次")),
+          label: tr("最近一次"),
           value: lastRun,
           title: "最近一次成功的模型压缩：压缩前估算 → 压缩后估算。"
         })
@@ -1396,7 +1396,7 @@ function DiagGroups({ health }) {
       // Full-width: the model identity is the answer to "which one actually ran",
       // and a fallback needs to name both models, which does not fit half a row.
       h("div", { className: "dsh-ledger-last-model", "data-fellback": last.fellBack ? "1" : undefined },
-        h("span", { className: "dsh-ledger-last-model-key" }, tr(tr("上次用的模型"))),
+        h("span", { className: "dsh-ledger-last-model-key" }, tr("上次用的模型")),
         h("span", { className: "dsh-ledger-last-model-val", title: lastModelLabel }, lastModelLabel),
         lastModelNote ? h("span", { className: "dsh-ledger-last-model-at" }, lastModelNote) : null,
         last.fellBack && last.failedModel
@@ -1406,18 +1406,18 @@ function DiagGroups({ health }) {
       )
     ),
     h("div", { className: "dsh-ledger-diag-group", "data-kind": "mechanical" },
-      h(DiagGroupHead, { title: tr(tr("非模型压缩")), note: "本地改写，不调模型、不花 token" }),
+      h(DiagGroupHead, { title: tr("非模型压缩"), note: "本地改写，不调模型、不花 token" }),
       h("div", { className: "dsh-ledger-grid" },
         // Cell order mirrors the model group on purpose: the two trigger counts
         // first, then 失败, then 共省, then 最近一次. Reading the two groups side by
         // side should compare the same positions, not two different layouts.
         h(DiagCell, {
-          label: tr(tr("手动折页")),
+          label: tr("手动折页"),
           value: String(mechanical.manual ?? 0),
           title: "你点「手动机械压缩」的次数，或 /compact-manager ledger。把旧历史换成短卡。"
         }),
         h(DiagCell, {
-          label: tr(tr("接管折页")),
+          label: tr("接管折页"),
           value: String(mechanical.replaced ?? 0),
           title: "「压缩引擎」选「机械」时，本该调模型的自动路径被改成折页的次数。大于 0 说明该设置在起作用。"
         }),
@@ -1428,7 +1428,7 @@ function DiagGroups({ health }) {
           title: "入境改写被会话拒绝的次数（surface op 格式不符、append 失败等）。一次处理遇到第一个错误就停。"
         }),
         h(DiagCell, {
-          label: tr(tr("共省")),
+          label: tr("共省"),
           value: formatTokens(mechanicalSaved) + " tok",
           title: "本组累计省下的估算 token：折页省量 + 入境定形省量。两者都是本地改写，不花 token。"
         }),
@@ -1441,7 +1441,7 @@ function DiagGroups({ health }) {
         // implementation health, not a reading of what the plugin saved. 贴图改写
         // stays as the one reshaping detail the saved-token total cannot convey.
         h(DiagCell, {
-          label: tr(tr("贴图改写")),
+          label: tr("贴图改写"),
           value: String(shaping.snapped ?? 0),
           title: "有多少个超大的工具结果被改写成了密排 PNG（省得比原文多才贴）。「允许密图」关闭时恒为 0。"
         })
@@ -1450,8 +1450,8 @@ function DiagGroups({ health }) {
       // model to name, so this row carries the timestamp that group shows on the
       // right of its own last-run row.
       h("div", { className: "dsh-ledger-last-model" },
-        h("span", { className: "dsh-ledger-last-model-key" }, tr(tr("上次折页时间"))),
-        h("span", { className: "dsh-ledger-last-model-val", title: lastFoldNote || tr(tr("尚未运行")) }, lastFoldNote || tr(tr("尚未运行")))
+        h("span", { className: "dsh-ledger-last-model-key" }, tr("上次折页时间")),
+        h("span", { className: "dsh-ledger-last-model-val", title: lastFoldNote || tr("尚未运行") }, lastFoldNote || tr("尚未运行"))
       )
     )
   );
