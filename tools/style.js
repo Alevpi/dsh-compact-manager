@@ -14,6 +14,7 @@
  */
 
 export const LEDGER_CSS = [
+  ".dsh-ledger-locale{margin-left:auto;max-width:112px;min-width:92px;padding:5px 8px;border:1px solid var(--dsw-alias-border-l4);border-radius:7px;background:var(--dsw-alias-interactive-bg-hover);color:var(--dsw-alias-label-primary);font:inherit;font-size:12px}",
   // --- second popup button (mechanical fold) --------------------------------
   // Sits directly under the model button, same width and rhythm, but visually
   // secondary: it is the cheaper action, not the default one.
