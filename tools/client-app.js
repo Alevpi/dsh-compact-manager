@@ -420,7 +420,7 @@ function useLocale() {
   }, []);
   return [locale, setLocale];
 }
-const LOCALE_NAMES const UI_TRANSLATIONS = {"en":{"合并摘要":"Merge summary","折页":"Fold history","正在提交":"Applying changes","等待当前步骤结束":"Waiting for the current step to finish","正在折页":"Folding history","正在合并摘要":"Merging summary","正在压缩":"Compacting","手动模型压缩":"Compact with model","再点一次确认折页":"Click again to confirm folding","手动机械压缩":"Fold history locally","压缩管理":"Compact Manager","正在读取设置…":"Loading settings…","测试中…":"Testing…","通过":"Passed","失败":"Failed","未知错误":"Unknown error","取消":"Cancel","已自动保存":"Saved automatically","未保存：":"Unsaved:","保存中…":"Saving…","读取失败":"Failed to load","记录已清除":"Records cleared","清除失败":"Failed to clear","测试失败":"Test failed","重试":"Retry","刷新":"Refresh","清除记录":"Clear records","清除中…":"Clearing…","最近错误：":"Recent errors:","自动压缩":"Automatic","模型":"Model","机械":"Mechanical","状态":"Status","压缩引擎":"Compaction engine","算出的触发点":"Calculated trigger point","计算中…":"Calculating…","尚未运行":"Not run yet","最近一次":"Latest run","模型压缩":"Model compaction","压缩次数":"Compaction runs","手动压缩":"Manual compaction","共省":"Total saved","上次用的模型":"Last model used","非模型压缩":"Non-model compaction","手动折页":"Manual folding","接管折页":"Automatic folding takeover","贴图改写":"Image rewrites","上次折页时间":"Last fold time","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"This page failed to render. The details below can be shared with the developer.","再点一次把旧历史换成短卡，不可恢复":"Click again to replace old history with a compact card. This cannot be undone.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Mechanical folding: replace old history with a compact card. No model call or token cost.","（需再点一次确认）":"(Click again to confirm)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"This replaces old history with a compact card and cannot be undone. Click again to confirm.","已排除异常历史用量，当前按消息和工具估算。":"Abnormal historical usage was excluded; estimates are based on messages and tools.","已按新模型的上下文容量重新估算。":"Recalculated using the new model's context capacity.","当前会话的 Compact 后端尚未就绪。":"The Compact backend is not ready for this session.","重试压缩模型":"Retry model compaction","默认推理":"Default reasoning","长度 ":"Length ","启用自动压缩辅助":"Enable automatic compaction assistance","压缩方式":"Compaction strategy","官方优先，失败后救援":"Official first, fallback on failure","直接使用备用模型":"Use fallback model directly","救援前官方失败次数":"Official failures before fallback","次":"attempts","备用模型 1":"Fallback model 1","压缩模型":"Compaction model","请选择模型":"Select a model","模型默认":"Model default","备用模型 2":"Fallback model 2","备用压缩模型":"Secondary fallback model","不启用备用模型":"No fallback model","连通性测试":"Connectivity test","测试长度":"Test size","极小（≈200 tok）":"Tiny (≈200 tokens)","未配置":"Not configured","入境定形":"Ingress shaping","允许密图":"Allow dense images","入境阈值":"Ingress threshold","超过这个量才摘录或贴图。":"Summarize or render as an image only above this size.","传图像素预算":"Image pixel budget","密图节省":"Dense-image savings threshold","折页二次确认":"Confirm folding twice","读取中…":"Loading…","再点一次清空全部历史记录，不可恢复":"Click again to clear all history records. This cannot be undone.","清空所有累计记录，包括磁盘上的统计文件":"Clear all accumulated records, including statistics files on disk.","再点一次确认清除":"Click again to confirm clearing","接管自动压缩阈值":"Override automatic compaction threshold","窗口 ":"Window "," tok · 输出预留 ":" tokens · Reserved output "," tok · 消息预算 ":" tokens · Message budget ","保留原文 ":"Preserved text ","可压区域 ":"Foldable region ","窗口 × ":"Window × ","← 采用":"Use this value","消息预算 − headroom":"Message budget − headroom","预留空间 ":"Reserved headroom ","输出预留 ":"Reserved output ","按当前模型计价：":"Cost estimate for the current model:"," 分 ":" min "," 秒":" sec","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"No compaction model is selected and the engine is Mechanical: automatic compaction will fold history locally. Manual model compaction above still uses the official summarizer.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"No compaction model is selected. Manual model compaction uses the official summarizer (the current chat model). If it fails, no fallback model is available; you will be asked to select a compaction model."},"ru":{"合并摘要":"Объединение сводки","折页":"Сворачивание истории","正在提交":"Применение изменений","等待当前步骤结束":"Ожидание завершения текущего шага","正在折页":"Сворачивание истории","正在合并摘要":"Объединение сводки","正在压缩":"Сжатие","手动模型压缩":"Сжать моделью","再点一次确认折页":"Нажмите ещё раз для подтверждения","手动机械压缩":"Механически свернуть историю","压缩管理":"Управление сжатием","正在读取设置…":"Загрузка настроек…","测试中…":"Выполняется тест…","通过":"Успешно","失败":"Ошибка","未知错误":"Неизвестная ошибка","取消":"Отмена","已自动保存":"Сохранено автоматически","未保存：":"Не сохранено:","保存中…":"Сохранение…","读取失败":"Ошибка чтения","记录已清除":"Записи очищены","清除失败":"Не удалось очистить","测试失败":"Ошибка теста","重试":"Повторить","刷新":"Обновить","清除记录":"Очистить записи","清除中…":"Очистка…","最近错误：":"Последние ошибки:","自动压缩":"Автоматическое","模型":"Модель","机械":"Механический","状态":"Состояние","压缩引擎":"Движок сжатия","算出的触发点":"Рассчитанный порог","计算中…":"Расчёт…","尚未运行":"Ещё не запускалось","最近一次":"Последний запуск","模型压缩":"Сжатие моделью","压缩次数":"Количество сжатий","手动压缩":"Ручное сжатие","共省":"Всего сэкономлено","上次用的模型":"Последняя использованная модель","非模型压缩":"Сжатие без модели","手动折页":"Ручное сворачивание","接管折页":"Перехват сворачивания","贴图改写":"Преобразование в изображения","上次折页时间":"Время последнего сворачивания","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику.","再点一次把旧历史换成短卡，不可恢复":"Нажмите ещё раз, чтобы заменить старую историю краткой карточкой. Отменить это нельзя.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Механическое сворачивание: заменить старую историю краткой карточкой. Без вызова модели и расхода токенов.","（需再点一次确认）":"(Нужно повторное нажатие для подтверждения)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"Старая история будет заменена краткой карточкой. Это необратимо. Нажмите ещё раз для подтверждения.","已排除异常历史用量，当前按消息和工具估算。":"Аномальные исторические расходы исключены; оценка основана на сообщениях и инструментах.","已按新模型的上下文容量重新估算。":"Пересчитано с учётом размера контекста новой модели.","当前会话的 Compact 后端尚未就绪。":"Бэкенд Compact для этой сессии ещё не готов.","重试压缩模型":"Повторить сжатие моделью","默认推理":"По умолчанию модели","长度 ":"Длина ","启用自动压缩辅助":"Включить помощь автоматическому сжатию","压缩方式":"Способ сжатия","官方优先，失败后救援":"Сначала штатный, затем резервный","直接使用备用模型":"Сразу использовать резервную модель","救援前官方失败次数":"Число ошибок штатного сжатия до переключения","次":"попыток","备用模型 1":"Резервная модель 1","压缩模型":"Модель сжатия","请选择模型":"Выберите модель","模型默认":"По умолчанию модели","备用模型 2":"Резервная модель 2","备用压缩模型":"Вторая резервная модель","不启用备用模型":"Не использовать резервную модель","连通性测试":"Проверка соединения","测试长度":"Размер теста","极小（≈200 tok）":"Минимальный (≈200 токенов)","未配置":"Не настроено","入境定形":"Обработка входящих данных","允许密图":"Разрешить плотные изображения","入境阈值":"Порог входящих данных","超过这个量才摘录或贴图。":"Сокращать текст или создавать изображение только при превышении этого объёма.","传图像素预算":"Бюджет пикселей изображения","密图节省":"Порог экономии для плотного изображения","折页二次确认":"Повторное подтверждение сворачивания","读取中…":"Чтение…","再点一次清空全部历史记录，不可恢复":"Нажмите ещё раз, чтобы очистить всю историю. Это необратимо.","清空所有累计记录，包括磁盘上的统计文件":"Очистить все накопленные записи, включая файлы статистики на диске.","再点一次确认清除":"Нажмите ещё раз для подтверждения очистки","接管自动压缩阈值":"Переопределить порог автоматического сжатия","窗口 ":"Окно контекста "," tok · 输出预留 ":" токенов · Резерв вывода "," tok · 消息预算 ":" токенов · Бюджет сообщений ","保留原文 ":"Сохраняемый текст ","可压区域 ":"Область сжатия ","窗口 × ":"Окно × ","← 采用":"Применить это значение","消息预算 − headroom":"Бюджет сообщений − headroom","预留空间 ":"Резерв свободного места ","输出预留 ":"Резерв вывода ","按当前模型计价：":"Расчёт стоимости для текущей модели:"," 分 ":" мин "," 秒":" сек","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"Модель сжатия не выбрана, а движок установлен в режим «Механический»: автоматическое сжатие будет сворачивать историю локально. Ручное сжатие моделью по-прежнему использует штатный суммаризатор.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"Модель сжатия не выбрана. Ручное сжатие моделью использует штатный суммаризатор (модель текущего диалога). Если он завершится ошибкой, резервной модели нет — система предложит её выбрать.","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику."}};
+const LOCALE_NAMES const UI_TRANSLATIONS = {"en":{"合并摘要":"Merge summary","折页":"Fold history","正在提交":"Applying changes","等待当前步骤结束":"Waiting for the current step to finish","正在折页":"Folding history","正在合并摘要":"Merging summary","正在压缩":"Compacting","手动模型压缩":"Compact with model","再点一次确认折页":"Click again to confirm folding","手动机械压缩":"Fold history locally","压缩管理":"Compact Manager","正在读取设置…":"Loading settings…","测试中…":"Testing…","通过":"Passed","失败":"Failed","未知错误":"Unknown error","取消":"Cancel","已自动保存":"Saved automatically","未保存：":"Unsaved:","保存中…":"Saving…","读取失败":"Failed to load","记录已清除":"Records cleared","清除失败":"Failed to clear","测试失败":"Test failed","重试":"Retry","刷新":"Refresh","清除记录":"Clear records","清除中…":"Clearing…","最近错误：":"Recent errors:","自动压缩":"Automatic","模型":"Model","机械":"Mechanical","状态":"Status","压缩引擎":"Compaction engine","算出的触发点":"Calculated trigger point","计算中…":"Calculating…","尚未运行":"Not run yet","最近一次":"Latest run","模型压缩":"Model compaction","压缩次数":"Compaction runs","手动压缩":"Manual compaction","共省":"Total saved","上次用的模型":"Last model used","非模型压缩":"Non-model compaction","手动折页":"Manual folding","接管折页":"Automatic folding takeover","贴图改写":"Image rewrites","上次折页时间":"Last fold time","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"This page failed to render. The details below can be shared with the developer.","再点一次把旧历史换成短卡，不可恢复":"Click again to replace old history with a compact card. This cannot be undone.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Mechanical folding: replace old history with a compact card. No model call or token cost.","（需再点一次确认）":"(Click again to confirm)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"This replaces old history with a compact card and cannot be undone. Click again to confirm.","已排除异常历史用量，当前按消息和工具估算。":"Abnormal historical usage was excluded; estimates are based on messages and tools.","已按新模型的上下文容量重新估算。":"Recalculated using the new model's context capacity.","当前会话的 Compact 后端尚未就绪。":"The Compact backend is not ready for this session.","重试压缩模型":"Retry model compaction","默认推理":"Default reasoning","长度 ":"Length ","启用自动压缩辅助":"Enable automatic compaction assistance","压缩方式":"Compaction strategy","官方优先，失败后救援":"Official first, fallback on failure","直接使用备用模型":"Use fallback model directly","救援前官方失败次数":"Official failures before fallback","次":"attempts","备用模型 1":"Fallback model 1","压缩模型":"Compaction model","请选择模型":"Select a model","模型默认":"Model default","备用模型 2":"Fallback model 2","备用压缩模型":"Secondary fallback model","不启用备用模型":"No fallback model","连通性测试":"Connectivity test","测试长度":"Test size","极小（≈200 tok）":"Tiny (≈200 tokens)","未配置":"Not configured","入境定形":"Ingress shaping","允许密图":"Allow dense images","入境阈值":"Ingress threshold","超过这个量才摘录或贴图。":"Summarize or render as an image only above this size.","传图像素预算":"Image pixel budget","密图节省":"Dense-image savings threshold","折页二次确认":"Confirm folding twice","读取中…":"Loading…","再点一次清空全部历史记录，不可恢复":"Click again to clear all history records. This cannot be undone.","清空所有累计记录，包括磁盘上的统计文件":"Clear all accumulated records, including statistics files on disk.","再点一次确认清除":"Click again to confirm clearing","接管自动压缩阈值":"Override automatic compaction threshold","窗口 ":"Window "," tok · 输出预留 ":" tokens · Reserved output "," tok · 消息预算 ":" tokens · Message budget ","保留原文 ":"Preserved text ","可压区域 ":"Foldable region ","窗口 × ":"Window × ","← 采用":"Use this value","消息预算 − headroom":"Message budget − headroom","预留空间 ":"Reserved headroom ","输出预留 ":"Reserved output ","按当前模型计价：":"Cost estimate for the current model:"," 分 ":" min "," 秒":" sec","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"No compaction model is selected and the engine is Mechanical: automatic compaction will fold history locally. Manual model compaction above still uses the official summarizer.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"No compaction model is selected. Manual model compaction uses the official summarizer (the current chat model). If it fails, no fallback model is available; you will be asked to select a compaction model.","压缩引擎选了「机械」：自动压缩由本地折页接管，下面这些模型设置只在手动模型压缩与官方 /compact 时才会用到该模型。":"The Mechanical engine handles automatic compaction through local folding. The model settings below apply only to manual model compaction and the official /compact command.","直接使用备用模型 1，失败后切备用模型 2，官方摘要器不参与。自动压缩和「手动模型压缩」都按这个走。":"Use fallback model 1 directly, then fallback model 2 if it fails. The official summarizer is bypassed. Applies to automatic and manual model compaction.","真正负责压缩的模型。超长历史自动分块，保留近期消息和原始记录。":"The model that performs compaction. Long histories are split into chunks while recent messages and original records are preserved.","备用模型 1 · Reasoning level":"Fallback model 1 · Reasoning level","留空表示不启用：备用模型 1 失败就按失败处理，不会换模型重试。":"Leave empty to disable. If fallback model 1 fails, the request fails without retrying another model.","备用模型 2 · Reasoning level":"Fallback model 2 · Reasoning level","真实压缩请求；大档会花掉可观的 token":"Sends a real compaction request; larger tests may use significant tokens.","测试模型 1":"Test model 1","测试模型 2":"Test model 2","只裁当前回合紧邻上一步、还没发送的大 tool_result；已发送前缀逐字节不动。":"Only trims a large tool_result from the immediately preceding step in the current turn, before it is sent. Already-sent content is left byte-for-byte unchanged.","主模型 inputModalities 含 image，且图比原文更省时，才把头段渲染成点阵 PNG。":"Render the leading content as a raster PNG only if the main model supports images and the image is more token-efficient than the original text.","必须与 llm-deepseek 的 imagePixelBudget 一致（默认 640000）。画大了会被请求管线缩小，细节就没了。":"Must match llm-deepseek's imagePixelBudget (default 640000). Larger images are downscaled by the request pipeline and lose detail.","摘录 + 估图 token ≤ 原文的这个比例，才贴 PNG。":"Attach a PNG only when the estimated tokens for the excerpt plus image are at or below this fraction of the original.","「手动机械压缩」要再点一次；关掉则单击立即折页。":"Manual mechanical folding requires a second click. Turn this off to fold immediately with one click.","点“刷新”读取 Host 端计数：入境整形、两种压缩策略各自的次数。":"Select Refresh to read Host counters for ingress shaping and both compaction strategies.","命令：/compact-manager ledger|saviour|auto → 立即用该引擎压缩一次；":"Command: /compact-manager ledger|saviour|auto → run one compaction with that engine immediately;","/compact-manager status → 打印当前生效的触发点。":"/compact-manager status → print the currently active trigger point.","（mechanical 可作为 ledger 的别名）":"(mechanical is also accepted as an alias for ledger)","独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。":"Independent model compaction plus local mechanical folding. Ingress shaping acts on tool results before they reach the model; folding replaces old history with a compact card. Neither rewrites an already-sent prefix.","决定自动压缩走哪条路：机械＝本地折页接管，不调模型、不花 token；模型＝由压缩模型参与，具体是「官方优先失败后救援」还是「直接用模型」由下方「压缩方式」决定。手动按钮不受它影响：「手动模型压缩」永远走模型路径（具体按「压缩方式」），「手动机械压缩」永远折页。":"Chooses the automatic compaction path: Mechanical uses local folding without a model call or token cost; Model uses the configured compaction model. The strategy below determines whether the official summarizer runs first or the model is used directly. Manual buttons are unaffected: model compaction follows the selected strategy, while mechanical compaction always folds locally.","引擎决定由谁压缩，下面的数值决定什么时候压缩。改动即时生效并自动保存，下面的结果同步重算。":"The engine determines what performs compaction; the values below determine when it runs. Changes take effect immediately and are saved automatically, with results recalculated below.","开启：用本页的数值判断何时压缩（默认值与官方一致，所以不改也不会变）。关闭：完全沿用 compaction-basic 自带配置。":"On: use the values on this page to determine when to compact (defaults match the official settings). Off: use the built-in compaction-basic configuration.","触发线比例":"Trigger threshold ratio","上下文用到窗口的这个比例就触发压缩。但 headroom 是绝对值，窗口较小时它会更早生效，实际触发点总以右侧算出的为准。":"Compaction starts when context usage reaches this fraction of the window. Headroom is an absolute value and may trigger earlier for smaller windows; the calculated trigger point on the right is authoritative.","预留空间 headroom":"Reserved headroom","必须空着不用的 token 数，留给系统提示词变动和下一轮增长。固定 65536 在 1M 窗口只占 6.5%，在 131K 窗口会占掉一半——小窗口提前压缩就是它造成的。":"The number of tokens that must remain unused for system-prompt changes and the next turn. A fixed 65,536 tokens is only 6.5% of a 1M window but half of a 131K window, causing earlier compaction on smaller windows.","保留原文 retain":"Preserve original text (retain)","压缩后最近的这部分原文逐字保留，只压更早的。按消息预算（窗口 − 输出预留）算，不是按窗口。必须明显小于触发线，否则保留段会吞掉整个可压区域。":"Keep this much of the most recent conversation verbatim and compact only older content. It is measured against the message budget (window minus reserved output), not the full window. Keep it well below the trigger threshold or it may consume the entire foldable region.","接管开关已关闭，以下按本页数值试算；实际生效的是官方配置（默认 80% / 65536 / 16%）。":"The override is off. The values below are a preview; the active official settings are 80% / 65536 / 16%.","headroom 是绝对值，在这个窗口里它比触发线更紧，所以实际触发点被它压低到 ":"Headroom is an absolute value. Here it is more restrictive than the ratio, lowering the actual trigger point to ","窗口足够大，headroom 让位于触发线比例，实际触发点就是 ":"The window is large enough for the ratio to take precedence over headroom. The actual trigger point is ","保留比例 ":"Retain ratio ","% 会让保留段达到或超过触发点，":"% would make the preserved section reach or exceed the trigger point, ","每次压缩都会找不到可安全压缩的区域。已自动下调为 ":"leaving no safely foldable region. Automatically reduced to ","当前会话还没有路由过的模型，无法得到上下文窗口。先发一条消息，或先在别处选好模型。":"No model has been routed in this session, so its context window is unknown. Send a message or select a model elsewhere first."," 已吃满消息预算 ":" has consumed the entire message budget "," tok，永远不会压缩。请调小 headroom。":" tokens; compaction will never run. Reduce headroom."," 已超过窗口 ":" exceeds the context window ","正在读取…":"Loading…"},"ru":{"合并摘要":"Объединение сводки","折页":"Сворачивание истории","正在提交":"Применение изменений","等待当前步骤结束":"Ожидание завершения текущего шага","正在折页":"Сворачивание истории","正在合并摘要":"Объединение сводки","正在压缩":"Сжатие","手动模型压缩":"Сжать моделью","再点一次确认折页":"Нажмите ещё раз для подтверждения","手动机械压缩":"Механически свернуть историю","压缩管理":"Управление сжатием","正在读取设置…":"Загрузка настроек…","测试中…":"Выполняется тест…","通过":"Успешно","失败":"Ошибка","未知错误":"Неизвестная ошибка","取消":"Отмена","已自动保存":"Сохранено автоматически","未保存：":"Не сохранено:","保存中…":"Сохранение…","读取失败":"Ошибка чтения","记录已清除":"Записи очищены","清除失败":"Не удалось очистить","测试失败":"Ошибка теста","重试":"Повторить","刷新":"Обновить","清除记录":"Очистить записи","清除中…":"Очистка…","最近错误：":"Последние ошибки:","自动压缩":"Автоматическое","模型":"Модель","机械":"Механический","状态":"Состояние","压缩引擎":"Движок сжатия","算出的触发点":"Рассчитанный порог","计算中…":"Расчёт…","尚未运行":"Ещё не запускалось","最近一次":"Последний запуск","模型压缩":"Сжатие моделью","压缩次数":"Количество сжатий","手动压缩":"Ручное сжатие","共省":"Всего сэкономлено","上次用的模型":"Последняя использованная модель","非模型压缩":"Сжатие без модели","手动折页":"Ручное сворачивание","接管折页":"Перехват сворачивания","贴图改写":"Преобразование в изображения","上次折页时间":"Время последнего сворачивания","这个页面渲染时出错了。下面的信息可以直接交给开发者。":"Не удалось отобразить эту страницу. Эти сведения можно отправить разработчику.","再点一次把旧历史换成短卡，不可恢复":"Нажмите ещё раз, чтобы заменить старую историю краткой карточкой. Отменить это нельзя.","机械折页：把旧历史换成短卡，不调模型，不花 token":"Механическое сворачивание: заменить старую историю краткой карточкой. Без вызова модели и расхода токенов.","（需再点一次确认）":"(Нужно повторное нажатие для подтверждения)","这会把旧历史换成短卡，不可恢复。再点一次确认。":"Старая история будет заменена краткой карточкой. Это необратимо. Нажмите ещё раз для подтверждения.","已排除异常历史用量，当前按消息和工具估算。":"Аномальные исторические расходы исключены; оценка основана на сообщениях и инструментах.","已按新模型的上下文容量重新估算。":"Пересчитано с учётом размера контекста новой модели.","当前会话的 Compact 后端尚未就绪。":"Бэкенд Compact для этой сессии ещё не готов.","重试压缩模型":"Повторить сжатие моделью","默认推理":"По умолчанию модели","长度 ":"Длина ","启用自动压缩辅助":"Включить помощь автоматическому сжатию","压缩方式":"Способ сжатия","官方优先，失败后救援":"Сначала штатный, затем резервный","直接使用备用模型":"Сразу использовать резервную модель","救援前官方失败次数":"Число ошибок штатного сжатия до переключения","次":"попыток","备用模型 1":"Резервная модель 1","压缩模型":"Модель сжатия","请选择模型":"Выберите модель","模型默认":"По умолчанию модели","备用模型 2":"Резервная модель 2","备用压缩模型":"Вторая резервная модель","不启用备用模型":"Не использовать резервную модель","连通性测试":"Проверка соединения","测试长度":"Размер теста","极小（≈200 tok）":"Минимальный (≈200 токенов)","未配置":"Не настроено","入境定形":"Обработка входящих данных","允许密图":"Разрешить плотные изображения","入境阈值":"Порог входящих данных","超过这个量才摘录或贴图。":"Сокращать текст или создавать изображение только при превышении этого объёма.","传图像素预算":"Бюджет пикселей изображения","密图节省":"Порог экономии для плотного изображения","折页二次确认":"Повторное подтверждение сворачивания","读取中…":"Чтение…","再点一次清空全部历史记录，不可恢复":"Нажмите ещё раз, чтобы очистить всю историю. Это необратимо.","清空所有累计记录，包括磁盘上的统计文件":"Очистить все накопленные записи, включая файлы статистики на диске.","再点一次确认清除":"Нажмите ещё раз для подтверждения очистки","接管自动压缩阈值":"Переопределить порог автоматического сжатия","窗口 ":"Окно контекста "," tok · 输出预留 ":" токенов · Резерв вывода "," tok · 消息预算 ":" токенов · Бюджет сообщений ","保留原文 ":"Сохраняемый текст ","可压区域 ":"Область сжатия ","窗口 × ":"Окно × ","← 采用":"Применить это значение","消息预算 − headroom":"Бюджет сообщений − headroom","预留空间 ":"Резерв свободного места ","输出预留 ":"Резерв вывода ","按当前模型计价：":"Расчёт стоимости для текущей модели:"," 分 ":" мин "," 秒":" сек","未选择压缩模型，且压缩引擎为「机械」：自动压缩会做本地折页。上面的「手动模型压缩」仍会走官方摘要器。":"Модель сжатия не выбрана, а движок установлен в режим «Механический»: автоматическое сжатие будет сворачивать историю локально. Ручное сжатие моделью по-прежнему использует штатный суммаризатор.","未选择压缩模型：「手动模型压缩」会走官方摘要器（用当前对话的模型）。官方失败后没有救援模型可接手，届时会提示你选择压缩模型。":"Модель сжатия не выбрана. Ручное сжатие моделью использует штатный суммаризатор (модель текущего диалога). Если он завершится ошибкой, резервной модели нет — система предложит её выбрать.","压缩引擎选了「机械」：自动压缩由本地折页接管，下面这些模型设置只在手动模型压缩与官方 /compact 时才会用到该模型。":"机械引擎会通过本地折叠接管自动压缩。以下模型设置仅用于手动模型压缩和官方 /compact 命令。","直接使用备用模型 1，失败后切备用模型 2，官方摘要器不参与。自动压缩和「手动模型压缩」都按这个走。":"直接使用备用模型 1，失败后切换到备用模型 2，不调用官方摘要器。自动压缩和手动模型压缩均采用此策略。","真正负责压缩的模型。超长历史自动分块，保留近期消息和原始记录。":"实际执行压缩的模型。超长历史会自动分块，同时保留近期消息和原始记录。","备用模型 1 · Reasoning level":"备用模型 1 · 推理级别","留空表示不启用：备用模型 1 失败就按失败处理，不会换模型重试。":"留空表示禁用：备用模型 1 失败后直接判定失败，不会切换其他模型重试。","备用模型 2 · Reasoning level":"备用模型 2 · 推理级别","真实压缩请求；大档会花掉可观的 token":"会发送真实的压缩请求；较大的测试可能消耗大量 token。","测试模型 1":"测试模型 1","测试模型 2":"测试模型 2","只裁当前回合紧邻上一步、还没发送的大 tool_result；已发送前缀逐字节不动。":"只裁剪当前轮次紧邻上一步、尚未发送的大型 tool_result；已经发送的前缀逐字节保持不变。","主模型 inputModalities 含 image，且图比原文更省时，才把头段渲染成点阵 PNG。":"仅当主模型的 inputModalities 包含 image，且图像比原文更节省 token 时，才将前段内容渲染为点阵 PNG。","必须与 llm-deepseek 的 imagePixelBudget 一致（默认 640000）。画大了会被请求管线缩小，细节就没了。":"必须与 llm-deepseek 的 imagePixelBudget 一致（默认 640000）。尺寸过大的图像会被请求管线缩小，导致细节丢失。","摘录 + 估图 token ≤ 原文的这个比例，才贴 PNG。":"只有当摘录与图像的预估 token 总量不超过原文的这一比例时，才附加 PNG。","「手动机械压缩」要再点一次；关掉则单击立即折页。":"手动机械压缩需要再次点击确认；关闭后，单击即可立即折叠历史。","点“刷新”读取 Host 端计数：入境整形、两种压缩策略各自的次数。":"点击“刷新”读取 Host 端计数：入站整形以及两种压缩策略各自的执行次数。","命令：/compact-manager ledger|saviour|auto → 立即用该引擎压缩一次；":"命令：/compact-manager ledger|saviour|auto → 立即使用指定引擎执行一次压缩；","/compact-manager status → 打印当前生效的触发点。":"/compact-manager status → 输出当前生效的触发阈值。","（mechanical 可作为 ledger 的别名）":"（mechanical 也可作为 ledger 的别名）","独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。":"独立的模型压缩与本地机械折叠。入站整形会在工具结果进入模型前处理内容；折叠会将旧历史替换为简短卡片。两者都不会改写已发送的前缀。","决定自动压缩走哪条路：机械＝本地折页接管，不调模型、不花 token；模型＝由压缩模型参与，具体是「官方优先失败后救援」还是「直接用模型」由下方「压缩方式」决定。手动按钮不受它影响：「手动模型压缩」永远走模型路径（具体按「压缩方式」），「手动机械压缩」永远折页。":"决定自动压缩采用哪种方式：机械模式由本地折叠接管，不调用模型、不消耗 token；模型模式使用压缩模型。具体采用“官方优先、失败后备用”还是“直接使用模型”，由下方的“压缩方式”决定。手动按钮不受此设置影响：“手动模型压缩”始终走模型路径，“手动机械压缩”始终执行折叠。","引擎决定由谁压缩，下面的数值决定什么时候压缩。改动即时生效并自动保存，下面的结果同步重算。":"引擎决定由谁执行压缩，下面的数值决定何时触发。修改会立即生效并自动保存，下方结果也会同步重新计算。","开启：用本页的数值判断何时压缩（默认值与官方一致，所以不改也不会变）。关闭：完全沿用 compaction-basic 自带配置。":"开启：使用本页数值判断压缩时机（默认值与官方设置一致，不修改也不会改变行为）。关闭：完全沿用 compaction-basic 的内置配置。","触发线比例":"触发阈值比例","上下文用到窗口的这个比例就触发压缩。但 headroom 是绝对值，窗口较小时它会更早生效，实际触发点总以右侧算出的为准。":"当上下文使用量达到窗口的这一比例时触发压缩。但 headroom 是绝对值，在较小窗口中可能更早生效；实际触发点以右侧计算结果为准。","预留空间 headroom":"预留空间 headroom","必须空着不用的 token 数，留给系统提示词变动和下一轮增长。固定 65536 在 1M 窗口只占 6.5%，在 131K 窗口会占掉一半——小窗口提前压缩就是它造成的。":"必须保留不用的 token 数量，用于系统提示词变化和下一轮增长。固定的 65536 token 在 1M 窗口中仅占 6.5%，在 131K 窗口中却占一半，因此小窗口会更早触发压缩。","保留原文 retain":"保留原文 retain","压缩后最近的这部分原文逐字保留，只压更早的。按消息预算（窗口 − 输出预留）算，不是按窗口。必须明显小于触发线，否则保留段会吞掉整个可压区域。":"压缩后，最近的这部分内容将逐字保留，只压缩更早的历史。按消息预算（窗口减去输出预留）计算，而不是按整个窗口计算。该值必须明显低于触发阈值，否则保留区会占满整个可压缩区域。","接管开关已关闭，以下按本页数值试算；实际生效的是官方配置（默认 80% / 65536 / 16%）。":"接管开关已关闭。以下仅按本页数值进行试算；实际生效的是官方配置（默认 80% / 65536 / 16%）。","headroom 是绝对值，在这个窗口里它比触发线更紧，所以实际触发点被它压低到 ":"headroom 是绝对值。在此窗口中它比比例阈值更严格，因此实际触发点被降低至 ","窗口足够大，headroom 让位于触发线比例，实际触发点就是 ":"窗口足够大，headroom 不再优先，实际触发点由比例阈值决定，为 ","保留比例 ":"保留比例 ","% 会让保留段达到或超过触发点，":"% 会使保留区达到或超过触发点，","每次压缩都会找不到可安全压缩的区域。已自动下调为 ":"这样每次压缩都会找不到安全的可压缩区域。已自动下调为 ","当前会话还没有路由过的模型，无法得到上下文窗口。先发一条消息，或先在别处选好模型。":"当前会话尚未路由过模型，因此无法确定上下文窗口。请先发送一条消息，或在其他位置选择模型。"," 已吃满消息预算 ":" 已占满消息预算 "," tok，永远不会压缩。请调小 headroom。":" token，压缩将永远不会触发。请调小 headroom。"," 已超过窗口 ":" 已超出上下文窗口 ","正在读取…":"正在读取…"}};
 function tr(source) { return UI_TRANSLATIONS[activeLocale]?.[source] || UI_TRANSLATIONS.en[source] || source; }
 
 function SettingsPanel() {
@@ -865,10 +865,10 @@ function SettingsPanel() {
     // cannot be made — the row is gone, not merely uneditable.
     engineChoice(config) === "ledger"
       ? h("p", { className: "dsh-ledger-muted" },
-          "压缩引擎选了「机械」：自动压缩由本地折页接管，下面这些模型设置只在手动模型压缩与官方 /compact 时才会用到该模型。")
+          tr("压缩引擎选了「机械」：自动压缩由本地折页接管，下面这些模型设置只在手动模型压缩与官方 /compact 时才会用到该模型。"))
       : row("replace", tr("压缩方式"),
           config?.mode === "direct"
-            ? "直接使用备用模型 1，失败后切备用模型 2，官方摘要器不参与。自动压缩和「手动模型压缩」都按这个走。"
+            ? tr("直接使用备用模型 1，失败后切备用模型 2，官方摘要器不参与。自动压缩和「手动模型压缩」都按这个走。")
             : `先由官方摘要器处理，连续失败 ${config?.rescueAfterFailures ?? 2} 次后交给备用模型 1，再失败才切备用模型 2。自动压缩和「手动模型压缩」都按这个走。`,
           h("select", {
             className: "dsh-ledger-select",
@@ -886,7 +886,7 @@ function SettingsPanel() {
           "rescueAfterFailures", { min: 1, max: 5, step: 1, suffix: tr("次"), fallback: 2 })
       : null,
     row("bolt", tr("备用模型 1"),
-      "真正负责压缩的模型。超长历史自动分块，保留近期消息和原始记录。",
+      tr("真正负责压缩的模型。超长历史自动分块，保留近期消息和原始记录。"),
       h("select", {
         className: "dsh-ledger-select dsh-ledger-select-wide",
         value: selected,
@@ -902,7 +902,7 @@ function SettingsPanel() {
           value: JSON.stringify([model.provider, model.id])
         }, `${model.name} · ${model.provider}`))
       )),
-    row("gauge", "备用模型 1 · Reasoning level", null,
+    row("gauge", tr("备用模型 1 · Reasoning level"), null,
       h("select", {
         className: "dsh-ledger-select",
         value: config?.reasoningEffort ?? "",
@@ -919,7 +919,7 @@ function SettingsPanel() {
     row("replace", tr("备用模型 2"),
       config?.fallbackModel
         ? `备用模型 1 失败后自动改用 ${config.fallbackProvider}/${config.fallbackModel}。`
-        : "留空表示不启用：备用模型 1 失败就按失败处理，不会换模型重试。",
+        : tr("留空表示不启用：备用模型 1 失败就按失败处理，不会换模型重试。"),
       h("select", {
         className: "dsh-ledger-select dsh-ledger-select-wide",
         value: fallbackSelected,
@@ -936,7 +936,7 @@ function SettingsPanel() {
         }, `${model.name} · ${model.provider}`))
       )),
     config?.fallbackModel
-      ? row("gauge", "备用模型 2 · Reasoning level", null,
+      ? row("gauge", tr("备用模型 2 · Reasoning level"), null,
           h("select", {
             className: "dsh-ledger-select",
             value: config?.fallbackReasoningEffort ?? "",
@@ -957,7 +957,7 @@ function SettingsPanel() {
       h("div", { className: "dsh-ledger-probe-head" },
         h(SettingIcon, { name: "pulse", size: 13 }),
         h("span", { className: "dsh-ledger-probe-title" }, tr("连通性测试")),
-        h("span", { className: "dsh-ledger-probe-note" }, "真实压缩请求；大档会花掉可观的 token")
+        h("span", { className: "dsh-ledger-probe-note" }, tr("真实压缩请求；大档会花掉可观的 token"))
       ),
       h("div", { className: "dsh-ledger-probe-controls" },
         h("label", { className: "dsh-ledger-probe-label" }, tr("测试长度")),
@@ -973,8 +973,8 @@ function SettingsPanel() {
         )
       ),
       h("div", { className: "dsh-ledger-probe-buttons" },
-        probeButton("1", "测试模型 1", config?.model ? `${config.provider}/${config.model}` : tr("未配置")),
-        probeButton("2", "测试模型 2", config?.fallbackModel ? `${config.fallbackProvider}/${config.fallbackModel}` : tr("未配置"))
+        probeButton("1", tr("测试模型 1"), config?.model ? `${config.provider}/${config.model}` : tr("未配置")),
+        probeButton("2", tr("测试模型 2"), config?.fallbackModel ? `${config.fallbackProvider}/${config.fallbackModel}` : tr("未配置"))
       ),
       probeResult("1"),
       probeResult("2")
@@ -983,18 +983,18 @@ function SettingsPanel() {
 
   const ingressPane = h("div", { className: "dsh-ledger-tabpane" },
     toggle("ingress", tr("入境定形"),
-      "只裁当前回合紧邻上一步、还没发送的大 tool_result；已发送前缀逐字节不动。", "ingress"),
+      tr("只裁当前回合紧邻上一步、还没发送的大 tool_result；已发送前缀逐字节不动。"), "ingress"),
     toggle("image", tr("允许密图"),
-      "主模型 inputModalities 含 image，且图比原文更省时，才把头段渲染成点阵 PNG。", "snapImages"),
+      tr("主模型 inputModalities 含 image，且图比原文更省时，才把头段渲染成点阵 PNG。"), "snapImages"),
     number("gauge", tr("入境阈值"), tr("超过这个量才摘录或贴图。"), "minSnapTokens", { min: 200, max: 200000, step: 100, suffix: "tok", fallback: 3000 }),
     number("image", tr("传图像素预算"),
-      "必须与 llm-deepseek 的 imagePixelBudget 一致（默认 640000）。画大了会被请求管线缩小，细节就没了。",
+      tr("必须与 llm-deepseek 的 imagePixelBudget 一致（默认 640000）。画大了会被请求管线缩小，细节就没了。"),
       "imagePixelBudget", { min: 200000, max: 4000000, step: 10000, suffix: "px", fallback: 640000 }),
-    number("percent", tr("密图节省"), "摘录 + 估图 token ≤ 原文的这个比例，才贴 PNG。", "savingsRatio", { min: 5, max: 100, step: 1, suffix: "%", fallback: 85, scale: 100 }),
+    number("percent", tr("密图节省"), tr("摘录 + 估图 token ≤ 原文的这个比例，才贴 PNG。"), "savingsRatio", { min: 5, max: 100, step: 1, suffix: "%", fallback: 85, scale: 100 }),
     // The confirm toggle belongs with the mechanical half: it guards the manual fold
     // button, which is a ledger feature, not a model one. It was on the model tab
     // only because the fold tab used to hold it.
-    toggle("shield", tr("折页二次确认"), "「手动机械压缩」要再点一次；关掉则单击立即折页。", "confirmFold"),
+    toggle("shield", tr("折页二次确认"), tr("「手动机械压缩」要再点一次；关掉则单击立即折页。"), "confirmFold"),
   );
 
   // The fold tab is gone: everything it held described the same two decisions the
@@ -1021,7 +1021,7 @@ function SettingsPanel() {
       health ? h("span", { className: "dsh-ledger-ver" }, "v" + health.version) : null
     ),
     healthError ? h("div", { className: "dsh-ledger-note", "data-error": true }, healthError) : null,
-    health ? h(DiagGroups, { health }) : h("p", { className: "dsh-ledger-muted" }, "点“刷新”读取 Host 端计数：入境整形、两种压缩策略各自的次数。"),
+    health ? h(DiagGroups, { health }) : h("p", { className: "dsh-ledger-muted" }, tr("点“刷新”读取 Host 端计数：入境整形、两种压缩策略各自的次数。")),
     health && health.ingress.lastError
       ? h("div", { className: "dsh-ledger-note", "data-error": true }, tr("最近错误：") + health.ingress.lastError)
       : null,
@@ -1029,9 +1029,9 @@ function SettingsPanel() {
     // removed. It was reference material rather than a reading, so it went with
     // that tab: what remains on this tab is the live counters and the commands.
     h("p", { className: "dsh-ledger-muted" },
-      "命令：/compact-manager ledger|saviour|auto → 立即用该引擎压缩一次；"
-      + "/compact-manager status → 打印当前生效的触发点。"
-      + "（mechanical 可作为 ledger 的别名）")
+      tr("命令：/compact-manager ledger|saviour|auto → 立即用该引擎压缩一次；")
+      + tr("/compact-manager status → 打印当前生效的触发点。")
+      + tr("（mechanical 可作为 ledger 的别名）"))
   );
 
 
@@ -1050,7 +1050,7 @@ function SettingsPanel() {
         h("option", { value: "en" }, "English"), h("option", { value: "ru" }, "Русский")),
       health ? h("span", { className: "dsh-ledger-ver" }, "v" + health.version) : null
     ),
-    h("p", { className: "dsh-ledger-muted" }, "独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。"),
+    h("p", { className: "dsh-ledger-muted" }, tr("独立模型压缩 + 本地机械折页。入境定形在工具结果进模型前定形，折页把旧历史换成短卡，两者都不改写已发送的前缀。")),
     h(TabBar, { tabs: [
       { id: "trigger", label: tr("自动压缩"), icon: "gauge" },
       { id: "model", label: tr("模型"), icon: "model" },
@@ -1176,7 +1176,7 @@ function EngineChoice({ config, onPick }) {
  *  automatic compaction; `压缩方式` below only refines the model branch. */
 function engineRow(row, config, patch) {
   return row("replace", tr("压缩引擎"),
-    "决定自动压缩走哪条路：机械＝本地折页接管，不调模型、不花 token；模型＝由压缩模型参与，具体是「官方优先失败后救援」还是「直接用模型」由下方「压缩方式」决定。手动按钮不受它影响：「手动模型压缩」永远走模型路径（具体按「压缩方式」），「手动机械压缩」永远折页。",
+    tr("决定自动压缩走哪条路：机械＝本地折页接管，不调模型、不花 token；模型＝由压缩模型参与，具体是「官方优先失败后救援」还是「直接用模型」由下方「压缩方式」决定。手动按钮不受它影响：「手动模型压缩」永远走模型路径（具体按「压缩方式」），「手动机械压缩」永远折页。"),
     h(EngineChoice, { config, onPick: patch }));
 }
 
@@ -1206,7 +1206,7 @@ function TriggerPane({ config, patch, saving, preview, previewBusy, loadPreview,
 
   return h("div", { className: "dsh-ledger-tabpane" },
     h("p", { className: "dsh-ledger-muted" },
-      "引擎决定由谁压缩，下面的数值决定什么时候压缩。改动即时生效并自动保存，下面的结果同步重算。"),
+      tr("引擎决定由谁压缩，下面的数值决定什么时候压缩。改动即时生效并自动保存，下面的结果同步重算。")),
 
     // The engine choice leads this tab: it decides whether the threshold numbers
     // below are even consulted (the mechanical fold schedules itself), so putting it
@@ -1214,19 +1214,19 @@ function TriggerPane({ config, patch, saving, preview, previewBusy, loadPreview,
     engineRow(row, config, patch),
 
     toggle("pulse", tr("接管自动压缩阈值"), 
-      "开启：用本页的数值判断何时压缩（默认值与官方一致，所以不改也不会变）。关闭：完全沿用 compaction-basic 自带配置。",
+      tr("开启：用本页的数值判断何时压缩（默认值与官方一致，所以不改也不会变）。关闭：完全沿用 compaction-basic 自带配置。"),
       "thresholdOverride"),
 
-    number("gauge", "触发线比例",
-      "上下文用到窗口的这个比例就触发压缩。但 headroom 是绝对值，窗口较小时它会更早生效，实际触发点总以右侧算出的为准。",
+    number("gauge", tr("触发线比例"),
+      tr("上下文用到窗口的这个比例就触发压缩。但 headroom 是绝对值，窗口较小时它会更早生效，实际触发点总以右侧算出的为准。"),
       "thresholdRatio", { min: 10, max: 95, step: 1, suffix: "%", fallback: 80, scale: 100 }),
 
-    number("percent", "预留空间 headroom",
-      "必须空着不用的 token 数，留给系统提示词变动和下一轮增长。固定 65536 在 1M 窗口只占 6.5%，在 131K 窗口会占掉一半——小窗口提前压缩就是它造成的。",
+    number("percent", tr("预留空间 headroom"),
+      tr("必须空着不用的 token 数，留给系统提示词变动和下一轮增长。固定 65536 在 1M 窗口只占 6.5%，在 131K 窗口会占掉一半——小窗口提前压缩就是它造成的。"),
       "headroomTokens", { min: 0, max: 400000, step: 1024, suffix: "tok", fallback: 65536 }),
 
-    number("list", "保留原文 retain",
-      "压缩后最近的这部分原文逐字保留，只压更早的。按消息预算（窗口 − 输出预留）算，不是按窗口。必须明显小于触发线，否则保留段会吞掉整个可压区域。",
+    number("list", tr("保留原文 retain"),
+      tr("压缩后最近的这部分原文逐字保留，只压更早的。按消息预算（窗口 − 输出预留）算，不是按窗口。必须明显小于触发线，否则保留段会吞掉整个可压区域。"),
       "retainRatio", { min: 2, max: 50, step: 1, suffix: "%", fallback: 16, scale: 100 }),
 
     h("div", { className: "dsh-ledger-result" },
@@ -1242,7 +1242,7 @@ function TriggerPane({ config, patch, saving, preview, previewBusy, loadPreview,
 
       !config?.thresholdOverride && !preview?.error
         ? h("p", { className: "dsh-ledger-muted" },
-            "接管开关已关闭，以下按本页数值试算；实际生效的是官方配置（默认 80% / 65536 / 16%）。")
+            tr("接管开关已关闭，以下按本页数值试算；实际生效的是官方配置（默认 80% / 65536 / 16%）。"))
         : null,
 
       known
@@ -1281,26 +1281,26 @@ function TriggerPane({ config, patch, saving, preview, previewBusy, loadPreview,
               ),
               h("div", { className: "dsh-ledger-calc-note" },
                 cappedByHeadroom
-                  ? "headroom 是绝对值，在这个窗口里它比触发线更紧，所以实际触发点被它压低到 "
+                  ? tr("headroom 是绝对值，在这个窗口里它比触发线更紧，所以实际触发点被它压低到 ")
                     + percent.toFixed(1) + "%。"
-                  : "窗口足够大，headroom 让位于触发线比例，实际触发点就是 "
+                  : tr("窗口足够大，headroom 让位于触发线比例，实际触发点就是 ")
                     + (spec.thresholdRatio * 100).toFixed(0) + "%。")
             ),
 
             spec.retainClamped
               ? h("div", { className: "dsh-ledger-note", "data-error": true },
-                  "保留比例 " + (spec.retainRatio * 100).toFixed(0) + "% 会让保留段达到或超过触发点，"
-                  + "每次压缩都会找不到可安全压缩的区域。已自动下调为 " + formatTokens(spec.retainTokens) + " tok。")
+                  tr("保留比例 ") + (spec.retainRatio * 100).toFixed(0) + tr("% 会让保留段达到或超过触发点，")
+                  + tr("每次压缩都会找不到可安全压缩的区域。已自动下调为 ") + formatTokens(spec.retainTokens) + " tok。")
               : null
           )
         : h("p", { className: "dsh-ledger-muted", "data-error": preview?.error ? undefined : true },
             preview?.error ? "" : spec?.reason === "no-window"
-              ? "当前会话还没有路由过的模型，无法得到上下文窗口。先发一条消息，或先在别处选好模型。"
+              ? tr("当前会话还没有路由过的模型，无法得到上下文窗口。先发一条消息，或先在别处选好模型。")
               : spec?.reason === "headroom-over-budget"
-                ? tr("预留空间 ") + formatTokens(spec.headroomTokens) + " 已吃满消息预算 " + formatTokens(spec.messageBudget) + " tok，永远不会压缩。请调小 headroom。"
+                ? tr("预留空间 ") + formatTokens(spec.headroomTokens) + tr(" 已吃满消息预算 ") + formatTokens(spec.messageBudget) + tr(" tok，永远不会压缩。请调小 headroom。")
                 : spec?.reason === "reserved-over-window"
-                  ? tr("输出预留 ") + formatTokens(spec.reservedTokens) + " 已超过窗口 " + formatTokens(spec.contextWindow) + " tok。"
-                  : "正在读取…"),
+                  ? tr("输出预留 ") + formatTokens(spec.reservedTokens) + tr(" 已超过窗口 ") + formatTokens(spec.contextWindow) + " tok。"
+                  : tr("正在读取…")),
 
       preview?.model
         ? h("p", { className: "dsh-ledger-muted" }, tr("按当前模型计价：") + preview.model.provider + "/" + preview.model.model)
